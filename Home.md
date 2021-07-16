@@ -31,3 +31,6 @@ Parameters Setting: learning_rate = 0.002，batch_size = 64 (accelerate the trai
 **about the model**:
 
 - Making use of the general rules across cell types is important.
+
+### Plans
+- Try different architectures in order to improve the results.
