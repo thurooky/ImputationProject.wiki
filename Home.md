@@ -1,6 +1,6 @@
 ### Experiment Results
 
-Parameters Setting: learning_rate = 0.002，batch_size = 64 (accelerate)
+Parameters Setting: learning_rate = 0.002，batch_size = 64 (accelerate the training process)
 
 | Filters | n_layers | Pearson Correlation |
 | ------- | -------- | ------------------- |
