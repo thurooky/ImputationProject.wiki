@@ -1,3 +1,4 @@
+## Updated on July 16th, 2021
 ### Experiment Results
 
 Parameters Setting: learning_rate = 0.002，batch_size = 64 (accelerate the training process)
