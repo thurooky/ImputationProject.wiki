@@ -11,7 +11,7 @@ Parameters Setting: learning_rate = 0.002，batch_size = 64 (accelerate the trai
 | 32      | 10       | 0.4961              |
 | 32      | 11       | 0.5048              |
 
-![result](E:\大三暑假\暑研\proj\result.jpg)
+![result](https://github.com/thurooky/ImputationProject/blob/main/others/result.jpg)
 
 **model storage path**:   */mnt/data/imputation_yangyuan/models*
 
