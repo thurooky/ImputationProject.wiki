@@ -1,3 +1,31 @@
+## Updated on July 23rd, 2021
+### Evaluation Results
+
+| Assay_id/Mark | Loss     | Corrs |
+| ------------- | -------- | ----- |
+| M02/DNase-seq | 16879.48 | 0.676 |
+| M03/H2AFZ     | 2178.96  | 0.612 |
+| M04/H2AK5ac   | 1305.01  | 0.510 |
+| M08/H2BK15ac  | 1436.27  | 0.551 |
+| M10/H2BK5ac   | 2322.60  | 0.595 |
+| M12/H3K14ac   | 1464.83  | 0.663 |
+| M13/H3K18ac   | 1682.96  | 0.649 |
+| M16/H3K27ac   | 2464.65  | 0.514 |
+| M17/H3K27me3  | 1823.12  | 0.599 |
+| M18/H3K36me3  | 1801.93  | 0.504 |
+| M20/H3K4me1   | 1681.75  | 0.433 |
+| M21/H3K4me2   | 2827.55  | 0.319 |
+| M22/H3K4me3   | 3818.18  | 0.467 |
+| M24/H3K79me1  | 1586.70  | 0.468 |
+| M25/H3K79me2  | 2059.77  | 0.397 |
+| M26/H3K9ac    | 3414.52  | 0.494 |
+| M29/H3K9me3   | 1568.49  | 0.389 |
+| M32/H4K20me1  | 1661.67  | 0.465 |
+| M35/H4K91ac   | 2507.69  | 0.611 |
+
+I evaluated one of the trained models on the validation dataset by assays. As the table shows, **M21/H3K4me2**、**M25/H3K79me2** and **M29/H3K9me3** have lower corralation than the others.
+
+
 ## Updated on July 16th, 2021
 ### Experiment Results
 
@@ -34,3 +62,17 @@ Parameters Setting: learning_rate = 0.002，batch_size = 64 (accelerate the trai
 
 ### Plans
 - Try different architectures in order to improve the results.
+
+### To-do List
+
+#### Evaluation Results
+
+Check the results of the validation dataset by assays, in order to find the way to improve the model.
+
+#### Reading Materials
+
+Read some papers to learn different ways of constructing the sequence-based deep learning architecture.
+
+#### Possible new methods
+
+Based on what I will have learned and what we discussed, try different architectures and record the results. 
