@@ -1,3 +1,13 @@
+## Updated on August 6th, 2021
+### Ongoing Training Process
+
+- BatchNormalization is used for every convolution layer with a kernel size of 3x3;
+- To replace the single convolution layer 
+- The number of parameters in our current network is relatively small, which indicates that we can design a more complex network.
+- Still haven't found better ways than dot product to connect the two outputs from different branchs;
+- Read a few papers on TTS(text to speech), which involves some convolution modules to distract the information in the sequences like CBHG layer. https://github.com/AppleHolic/PytorchSR
+- I think maybe the size of the receptive field can help explain the leap between the 8 and 9 convolution layers. The dilation in layer 9 is set to be 256, which is twice the size as layer 8, and this may indicate that there is strong connection within the range of 256 bps.
+
 ## Updated on July 23rd, 2021
 ### Evaluation Results
 
