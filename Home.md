@@ -2,7 +2,7 @@
 ### Ongoing Training Process
 
 - BatchNormalization is used for every convolution layer with a kernel size of 3x3;
-- To replace the single convolution layer 
+- The original network used a single convolution layer with a big kernel to do the cell type embedding and the assay embedding; I tried to replace the single convolution layer with multiple convolution layers which have 3x3 kernel. 
 - The number of parameters in our current network is relatively small, which indicates that we can design a more complex network.
 - Still haven't found better ways than dot product to connect the two outputs from different branchs;
 - Read a few papers on TTS(text to speech), which involves some convolution modules to distract the information in the sequences like CBHG layer. https://github.com/AppleHolic/PytorchSR
