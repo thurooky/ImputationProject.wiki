@@ -1,8 +1,29 @@
+## Updated on August 13th, 2021
+### New Trials Comparison
+
+batchsize = 64, lr = 0.002
+
+| Method                        | Corr  |
+| ----------------------------- | ----- |
+| baseline                      | 0.487 |
+| +BN                           | 0.531 |
+| +Pooling                      | 0.375 |
+| +conv (kernel size = 1)       | 0.510 |
+| +conv (kernel size = 3) / +BN | 0.454 |
+
++BN: BN after each rconv-layer
+
++Pooling: Change the dot product into some kind of pooling layer
+
++conv (kernel size = 1): add a size 1 conv1d layer within the rconv block to increase nonlinearity in filters.
+
++conv (kernel size = 3): for the cell type embedding and the assay embedding: replace the single convolution layer with multiple convolution layers.
+
 ## Updated on August 6th, 2021
 ### Ongoing Training Process
 
 - BatchNormalization is used for every convolution layer with a kernel size of 3x3;
-- The original network used a single convolution layer with a big kernel to do the cell type embedding and the assay embedding; I tried to replace the single convolution layer with multiple convolution layers which have 3x3 kernel. 
+- The original network used a single convolution layer with a big kernel to do the cell type embedding and the assay embedding; I tried to replace the single convolution layer with multiple convolution layers which have size 3 kernel. 
 - The number of parameters in our current network is relatively small, which indicates that we can design a more complex network.
 - Still haven't found better ways than dot product to connect the two outputs from different branchs;
 - Read a few papers on TTS(text to speech), which involves some convolution modules to distract the information in the sequences like CBHG layer. https://github.com/AppleHolic/PytorchSR
