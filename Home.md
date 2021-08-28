@@ -1,4 +1,35 @@
 ## Updated on August 13th, 2021
+### Implementation of Emformer
+
+Based on the paper's figure of network architecture, I did an implementation of Enformer and the DilatedNetwork using Pytorch. I found that in our dataset, the impletation models didn't perform well. 
+
+### Results
+
+| n_filters | Adjustment 1 | Adjustment 2 |
+| --------- | ------------ | ------------ |
+| 32        | 0.5164       | 0.5228       |
+| 64        | 0.5277       | 0.5371       |
+| 96        | 0.536        | 0.5433       |
+| 128       | 0.5385       | 0.5433       |
+
+I notice that in the original network sum operation is used to combine maps in all filters into a single channel. The goodness of this approach is it doesn't introduce any new parameters; But on the other hand, it cannot make full use of the differentiation among the channels. Therefore, I replace the sum operation with a single convolution layer. 
+
+Here is what I have done:
+
+- Adjustment 1: keep dot product before doing convolution
+
+  ![1630109702338](https://github.com/thurooky/ImputationProject/blob/main/others/1630109702338.png)
+
+  
+
+- Adjustment 2: forgo dot product
+
+![1630109371091](https://github.com/thurooky/ImputationProject/blob/main/others/1630109371091.png)
+
+The training logs are shown as follows.
+
+![1630106737550](https://github.com/thurooky/ImputationProject/blob/main/others/1630106737550.png)![1630106758843](https://github.com/thurooky/ImputationProject/blob/main/others/1630106758843.png)![1630107638460](C:\Users\HP\AppData\Roaming\Typora\typora-user-images\1630107638460.png)
+## Updated on August 13th, 2021
 ### New Trials Comparison
 
 batchsize = 64, lr = 0.002
