@@ -28,7 +28,9 @@ Here is what I have done:
 
 The training logs are shown as follows.
 
-![1630106737550](https://github.com/thurooky/ImputationProject/blob/main/others/1630106737550.png)![1630106758843](https://github.com/thurooky/ImputationProject/blob/main/others/1630106758843.png)![1630107638460](C:\Users\HP\AppData\Roaming\Typora\typora-user-images\1630107638460.png)
+![1630106737550](https://github.com/thurooky/ImputationProject/blob/main/others/1630106737550.png)
+![1630106758843](https://github.com/thurooky/ImputationProject/blob/main/others/1630106758843.png)
+![1630107638460](C:\Users\HP\AppData\Roaming\Typora\typora-user-images\1630107638460.png)
 ## Updated on August 13th, 2021
 ### New Trials Comparison
 
