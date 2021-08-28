@@ -1,4 +1,4 @@
-## Updated on August 13th, 2021
+## Updated on August 27th, 2021
 ### Implementation of Emformer
 
 Based on the paper's figure of network architecture, I did an implementation of Enformer and the DilatedNetwork using Pytorch. I found that in our dataset, the impletation models didn't perform well. 
@@ -30,7 +30,8 @@ The training logs are shown as follows.
 
 ![1630106737550](https://github.com/thurooky/ImputationProject/blob/main/others/1630106737550.png)
 ![1630106758843](https://github.com/thurooky/ImputationProject/blob/main/others/1630106758843.png)
-![1630107638460](C:\Users\HP\AppData\Roaming\Typora\typora-user-images\1630107638460.png)
+![1630107638460](C:\Users\HP\AppData\Roaming\Typora\typora-user-images/1630107638460.png)
+
 ## Updated on August 13th, 2021
 ### New Trials Comparison
 
